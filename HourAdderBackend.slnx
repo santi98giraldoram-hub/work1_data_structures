@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Backend/">
+    <Project Path="HourAdderBackend/HourAdderBackend.csproj" Id="76a6467b-cf2f-44bd-84e1-f97b74f2a4a5" />
+  </Folder>
+  <Folder Name="/Frontend/">
+    <Project Path="HourAdderFrontend/HourAdderFrontend.csproj" Id="8ebcd148-f838-4270-9e45-a131c7b71b22" />
+  </Folder>
+</Solution>
